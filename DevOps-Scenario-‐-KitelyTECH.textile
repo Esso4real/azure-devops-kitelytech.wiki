@@ -9,7 +9,7 @@ _Given this information please explain in detail how you would set up an environ
 
 ## Architecture
 
-![](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/apps/media/fully-managed-secure-apps.svg)
+!image_URL_here
 
 - Our developers working in India will connect to resources provisioned in the U.S region using an Internal LoadBalancer (ILB) from an  ExpressRoute / VPN for secure connection.
 
